@@ -1,0 +1,114 @@
+{
+  "motor_model": {
+    "tau_peak_Nm": [
+      23.7,
+      23.7,
+      45.43
+    ],
+    "w_free_rad_s": [
+      30.0,
+      30.0,
+      15.65
+    ],
+    "w_knee_rad_s": [
+      15.0,
+      15.0,
+      7.83
+    ],
+    "note": "GO-M8010-6 data (23.7 N m, 30 rad/s); knee scaled by its extra reduction; break point at half speed assumed"
+  },
+  "swing": {
+    "computed torque": {
+      "err_max_mm": 5.0135166399999616,
+      "err_rms_mm": 2.5206052799409306,
+      "tau_max_Nm": [
+        5.55,
+        17.18,
+        16.6
+      ],
+      "qd_max_rad_s": [
+        0.19,
+        8.46,
+        7.99
+      ]
+    },
+    "joint PD": {
+      "err_max_mm": 20.710279643254538,
+      "err_rms_mm": 9.86476604412163,
+      "tau_max_Nm": [
+        1.95,
+        19.85,
+        18.08
+      ],
+      "qd_max_rad_s": [
+        0.5,
+        9.62,
+        8.42
+      ]
+    },
+    "gait": {
+      "period_s": 0.5,
+      "duty": 0.5,
+      "stride_m": 0.2,
+      "lift_m": 0.09,
+      "foot_speed_in_stance_m_s": 0.8
+    }
+  },
+  "squat": {
+    "freq_Hz": 0.8,
+    "height_range_ref_m": [
+      0.17,
+      0.32
+    ],
+    "height_range_sim_m": [
+      0.16110505071294778,
+      0.3108227979653879
+    ],
+    "err_max_mm": 9.875366217877795,
+    "tau_max_Nm": [
+      4.24,
+      2.64,
+      11.07
+    ]
+  },
+  "jump": {
+    "stand_height_m": 0.27,
+    "crouch_height_m": 0.17,
+    "apex_height_m": 0.5209216078044135,
+    "jump_height_m": 0.2509216078044135,
+    "takeoff_speed_m_s": 2.069901226383459,
+    "push_duration_s": 0.1160000000000001,
+    "flight_time_s": 0.38800000000000034,
+    "peak_landing_force_N": 164.5373159241136,
+    "peak_landing_force_over_weight": 4.411931425676314,
+    "final_height_m": 0.2623783542116934,
+    "tau_max_Nm": [
+      23.7,
+      13.22,
+      45.43
+    ],
+    "qd_max_rad_s": [
+      6.07,
+      6.2,
+      11.78
+    ]
+  },
+  "hop": {
+    "apex_target_m": 0.42,
+    "hops": 15,
+    "apex_last6_mean_m": 0.42087418527222736,
+    "apex_last6_std_mm": 4.71797482358446,
+    "hop_frequency_Hz": 2.5862068965520084,
+    "peak_grf_N": 215.5832794168409,
+    "tau_max_Nm": [
+      23.7,
+      9.62,
+      45.43
+    ],
+    "qd_max_rad_s": [
+      0.63,
+      5.79,
+      11.15
+    ]
+  }
+}

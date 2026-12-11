@@ -1,0 +1,11 @@
+{
+  "drop_m": 0.12,
+  "peak_grf_N": 212.63721529584623,
+  "peak_grf_over_weight": 5.701690264989644,
+  "steady_grf_N": 37.29059077422969,
+  "weight_N": 37.29371562,
+  "steady_height_m": 0.27814597377383504,
+  "peak_knee_torque_Nm": 15.729521081423387,
+  "knee_limit_Nm": 45.43,
+  "settling_time_s": 0.5900000000000004
+}
