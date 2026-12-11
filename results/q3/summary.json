@@ -1,0 +1,271 @@
+{
+  "tour": {
+    "speed_at_1ms_mean": 1.000493059412854,
+    "speed_at_1ms_std": 0.02061235546405157,
+    "yaw_rate_cmd": 1.0,
+    "yaw_rate_mean": 1.0030566076641676,
+    "roll_max_deg_trot": 1.5517767248166932,
+    "pitch_max_deg_trot": 1.6603160811453754,
+    "height_mean_walk": 0.2973059926336902,
+    "heading_change_deg": 179.96034096757373,
+    "standup_time_s": 2.1999999999999127
+  },
+  "marks": {
+    "standup": 0.6000000000000004,
+    "trot": 2.7999999999999132,
+    "ramp": 3.999999999999781,
+    "slow": 7.499999999999396,
+    "turn": 8.499999999999508,
+    "decel": 11.642000000000557,
+    "stop": 13.642000000001225,
+    "end": 15.142000000001726
+  },
+  "push_clips": {
+    "q3_push_trot": {
+      "force_N": 220.0,
+      "walking": true,
+      "fell": false,
+      "roll_max_deg": 13.09713432864341,
+      "drift_m": 0.25597196313716364
+    },
+    "q3_push_stand": {
+      "force_N": 150.0,
+      "walking": false,
+      "fell": true,
+      "roll_max_deg": 179.72961730072535,
+      "drift_m": 0.184064896777947
+    }
+  },
+  "push_study": {
+    "stand": [
+      {
+        "force_N": 40.0,
+        "walking": false,
+        "fell": false,
+        "roll_max_deg": 0.24088307906139855,
+        "drift_m": 0.006317875322173476
+      },
+      {
+        "force_N": 60.0,
+        "walking": false,
+        "fell": false,
+        "roll_max_deg": 1.6934171115594228,
+        "drift_m": 0.012755358842091502
+      },
+      {
+        "force_N": 80.0,
+        "walking": false,
+        "fell": false,
+        "roll_max_deg": 3.3658980956270304,
+        "drift_m": 0.021007318351145055
+      },
+      {
+        "force_N": 100.0,
+        "walking": false,
+        "fell": false,
+        "roll_max_deg": 3.4630519293861948,
+        "drift_m": 0.029649122942527844
+      },
+      {
+        "force_N": 120.0,
+        "walking": false,
+        "fell": false,
+        "roll_max_deg": 15.331133514770135,
+        "drift_m": 0.038616326453987715
+      },
+      {
+        "force_N": 140.0,
+        "walking": false,
+        "fell": true,
+        "roll_max_deg": 179.99238437516857,
+        "drift_m": 0.12695074579122387
+      },
+      {
+        "force_N": 160.0,
+        "walking": false,
+        "fell": true,
+        "roll_max_deg": 179.86909321979363,
+        "drift_m": 0.1802987868506666
+      },
+      {
+        "force_N": 180.0,
+        "walking": false,
+        "fell": true,
+        "roll_max_deg": 179.9663278254172,
+        "drift_m": 0.18671399731351782
+      },
+      {
+        "force_N": 200.0,
+        "walking": false,
+        "fell": true,
+        "roll_max_deg": 179.14634495129792,
+        "drift_m": 0.255533469021113
+      },
+      {
+        "force_N": 220.0,
+        "walking": false,
+        "fell": true,
+        "roll_max_deg": 179.99534075269077,
+        "drift_m": 0.3101388965107893
+      },
+      {
+        "force_N": 240.0,
+        "walking": false,
+        "fell": true,
+        "roll_max_deg": 179.58205320834358,
+        "drift_m": 0.5302987361545036
+      },
+      {
+        "force_N": 260.0,
+        "walking": false,
+        "fell": true,
+        "roll_max_deg": 179.7355377179106,
+        "drift_m": 1.0611813263576428
+      },
+      {
+        "force_N": 280.0,
+        "walking": false,
+        "fell": true,
+        "roll_max_deg": 179.77048214891943,
+        "drift_m": 0.47227100934773186
+      },
+      {
+        "force_N": 300.0,
+        "walking": false,
+        "fell": true,
+        "roll_max_deg": 179.46956762721058,
+        "drift_m": 0.5401218834657845
+      },
+      {
+        "force_N": 320.0,
+        "walking": false,
+        "fell": true,
+        "roll_max_deg": 179.95702522398258,
+        "drift_m": 0.6165021168125445
+      },
+      {
+        "force_N": 340.0,
+        "walking": false,
+        "fell": true,
+        "roll_max_deg": 179.74710178209392,
+        "drift_m": 0.7143448689400888
+      }
+    ],
+    "trot": [
+      {
+        "force_N": 40.0,
+        "walking": true,
+        "fell": false,
+        "roll_max_deg": 1.9794041224971268,
+        "drift_m": 0.03591296340089097
+      },
+      {
+        "force_N": 60.0,
+        "walking": true,
+        "fell": false,
+        "roll_max_deg": 2.919272010429144,
+        "drift_m": 0.0575673731422056
+      },
+      {
+        "force_N": 80.0,
+        "walking": true,
+        "fell": false,
+        "roll_max_deg": 3.8821810782346455,
+        "drift_m": 0.07990636999576296
+      },
+      {
+        "force_N": 100.0,
+        "walking": true,
+        "fell": false,
+        "roll_max_deg": 4.938247591115106,
+        "drift_m": 0.10218189955582004
+      },
+      {
+        "force_N": 120.0,
+        "walking": true,
+        "fell": false,
+        "roll_max_deg": 6.305287967902444,
+        "drift_m": 0.12321123421320065
+      },
+      {
+        "force_N": 140.0,
+        "walking": true,
+        "fell": false,
+        "roll_max_deg": 7.755841813001856,
+        "drift_m": 0.1400159481245514
+      },
+      {
+        "force_N": 160.0,
+        "walking": true,
+        "fell": false,
+        "roll_max_deg": 19.37876847431492,
+        "drift_m": 0.16107766232131113
+      },
+      {
+        "force_N": 180.0,
+        "walking": true,
+        "fell": false,
+        "roll_max_deg": 11.703257500047767,
+        "drift_m": 0.20687664769616976
+      },
+      {
+        "force_N": 200.0,
+        "walking": true,
+        "fell": false,
+        "roll_max_deg": 11.702418789574038,
+        "drift_m": 0.2258872613928448
+      },
+      {
+        "force_N": 220.0,
+        "walking": true,
+        "fell": false,
+        "roll_max_deg": 13.09713432864341,
+        "drift_m": 0.25597196313716364
+      },
+      {
+        "force_N": 240.0,
+        "walking": true,
+        "fell": false,
+        "roll_max_deg": 15.811075689610458,
+        "drift_m": 0.31115131886945024
+      },
+      {
+        "force_N": 260.0,
+        "walking": true,
+        "fell": false,
+        "roll_max_deg": 19.10572349503664,
+        "drift_m": 0.38080317232345046
+      },
+      {
+        "force_N": 280.0,
+        "walking": true,
+        "fell": true,
+        "roll_max_deg": 179.99804534230435,
+        "drift_m": 0.4534452233668529
+      },
+      {
+        "force_N": 300.0,
+        "walking": true,
+        "fell": true,
+        "roll_max_deg": 179.9941497070055,
+        "drift_m": 0.530905122428147
+      },
+      {
+        "force_N": 320.0,
+        "walking": true,
+        "fell": true,
+        "roll_max_deg": 179.95092873977666,
+        "drift_m": 0.7618766968549885
+      },
+      {
+        "force_N": 340.0,
+        "walking": true,
+        "fell": true,
+        "roll_max_deg": 179.99486023417194,
+        "drift_m": 0.7657883021285431
+      }
+    ]
+  },
+  "max_recovered_push_stand_N": 120.0,
+  "max_recovered_push_trot_N": 260.0
+}
