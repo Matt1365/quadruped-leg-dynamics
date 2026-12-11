@@ -12,6 +12,10 @@ and motor torque limits) serves as the physics engine and as an independent refe
 | **Q1** Model and verification | closed-form FK / IK / Jacobian and recursive Newton–Euler dynamics, verified against MuJoCo; vertical-rail test bench |
 | **Q2** Single-leg motion modes | swing tracking (computed torque), squat, maximal vertical jump, continuous hopping |
 | **Q3** Complete robot | stand-up, trot up to 1 m/s, turning, push recovery standing vs. trotting |
+| **Q4** Documentation | slow-motion 3D animations, showreel, tests, technical report |
+
+A 42-page technical report is in [`report/go2_dynamics_locomotion_report.docx`](report/go2_dynamics_locomotion_report.docx)
+and a 85 s showreel of all experiments in [`results/animations/go2_showreel.mp4`](results/animations/go2_showreel.mp4).
 
 ## Key results
 
@@ -60,6 +64,7 @@ weighted least-squares force distribution with friction-cone projection → τ =
 Raibert foot placement with minimum-jerk swing and Cartesian impedance for swing legs. Weighting the moment
 equations (w = 100) was the decisive step for roll stability in the trot.
 
+<p align="center"><img src="results/figures/q4_architecture.png" width="720"></p>
 <p align="center"><img src="results/figures/q3_tour.png" width="640"></p>
 <p align="center"><img src="results/figures/q3_push_study.png" width="720"></p>
 
@@ -67,9 +72,10 @@ equations (w = 100) was the decisive step for roll stability in the trot.
 
 ```
 src/go2leg/        model.py, kinematics.py, dynamics.py, control.py, motions.py, quadruped.py, render.py
-scripts/           q1_verify.py, q2_motions.py, q3_robot.py, q3_weight_study.py
+scripts/           q1_verify.py, q2_motions.py, q3_robot.py, q3_weight_study.py, q4_media.py
 tests/             pytest suite (kinematics/dynamics vs. MuJoCo, motion modes, locomotion)
 results/           figures, animations (MP4 + GIF), JSON/CSV summaries
+report/            technical report (Word) and its build scripts
 third_party/       official Unitree Go2 model (BSD-3-Clause, see NOTICE.md)
 ```
 
@@ -82,6 +88,7 @@ python scripts/q1_verify.py
 python scripts/q2_motions.py
 python scripts/q3_robot.py
 python scripts/q3_weight_study.py
+python scripts/q4_media.py
 pytest -q
 ```
 
